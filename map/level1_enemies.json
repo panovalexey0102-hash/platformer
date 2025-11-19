@@ -1,0 +1,17 @@
+{
+  "enemies":[
+    {
+      "name": "crocodile",
+      "start_pos": [21,9],
+      "final_pos": [26,9]
+    },
+    {
+     "name": "crocodile2",
+      "start_pos": [22,4],
+      "final_pos": [29,4]
+    }
+  ]
+
+
+
+}

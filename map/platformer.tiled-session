@@ -1,0 +1,75 @@
+{
+    "Map/SizeTest": {
+        "height": 4300,
+        "width": 2
+    },
+    "activeFile": "level_2.tmx",
+    "expandedProjectPaths": [
+        ".",
+        "tileset"
+    ],
+    "fileStates": {
+        "level_1.tmx": {
+            "scale": 1.8584375,
+            "selectedLayer": 0,
+            "viewCenter": {
+                "x": 639.7847654279468,
+                "y": 320.16142592903986
+            }
+        },
+        "level_1map.tmx": {
+            "scale": 3,
+            "selectedLayer": 0,
+            "viewCenter": {
+                "x": 384.3333333333333,
+                "y": 178.16666666666666
+            }
+        },
+        "level_2.tmx": {
+            "scale": 1.5,
+            "selectedLayer": 0,
+            "viewCenter": {
+                "x": 553.3333333333333,
+                "y": 267.33333333333326
+            }
+        },
+        "map_level1.tmx": {
+            "scale": 1.5,
+            "selectedLayer": 0,
+            "viewCenter": {
+                "x": 480.66666666666663,
+                "y": 381.33333333333326
+            }
+        },
+        "tiles.tsx": {
+            "dynamicWrapping": true,
+            "scaleInDock": 1,
+            "scaleInEditor": 5.5
+        },
+        "tileset/titles.tsx": {
+            "dynamicWrapping": true,
+            "scaleInDock": 0.125,
+            "scaleInEditor": 0.33
+        }
+    },
+    "last.imagePath": "C:/Users/User/PycharmProjects/Platformer/sprites",
+    "map.lastUsedFormat": "tmx",
+    "map.tileHeight": 32,
+    "map.tileWidth": 32,
+    "map.width": 40,
+    "openFiles": [
+        "tileset/titles.tsx",
+        "map_level1.tmx",
+        "level_2.tmx"
+    ],
+    "project": "platformer.tiled-project",
+    "recentFiles": [
+        "tileset/titles.tsx",
+        "map_level1.tmx",
+        "level_2.tmx",
+        "tiles.tsx",
+        "level_1map.tmx"
+    ],
+    "tileset.lastUsedFormat": "tsx",
+    "tileset.type": 1
+}
